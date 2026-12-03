@@ -216,6 +216,7 @@ WebAssembly module; later runs use the cached build.
 git clone https://github.com/mrDonf/RTL_Quality.git
 cd RTL_Quality
 powershell -ExecutionPolicy Bypass -File install.ps1
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 .venv\Scripts\Activate.ps1
 rtlq techs
 ```
